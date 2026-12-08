@@ -1,56 +1,40 @@
-# 📊 EnterpriseReportSystem (ASP.NET Core MVC)
 
-Корпоративна уеб система за автоматизирано импортиране, валидиране, обработка и генериране на бизнес отчети от външни файлове, изградена върху **ASP.NET Core MVC** и **Entity Framework Core**.
+## 📊 EnterpriseReportSystem (ASP.NET Core MVC)
 
-> **🚧 Статус на проекта:** В активна разработка *(Work in Progress)* — основната слоеста архитектура, базата данни и моделите са изградени; предстои завършване на потребителския интерфейс, експорта и модулните тестове.
+An enterprise web application for automated importing, validation, processing, and generation of business reports from external files, built on **ASP.NET Core MVC** and **Entity Framework Core**.
 
----
+🚧 **Project Status:** Work in Progress — the core layered architecture, database schema, and domain models are implemented; UI finalization, report export, and unit testing are currently underway.
 
-## 🏗️ Архитектура и Структура на Проекта
+### 🏗 Architecture & Project Structure
 
-Проектът следва **Layered Architecture (Слоеста архитектура)** с ясно разделение на отговорностите:
+The project follows **Layered Architecture** with clear separation of concerns:
 
-* **`Controllers/`** — Обработка на HTTP заявките, маршрутизация и връзка със сервизния слой.
-* **`Services/`** — Бизнес логика, парсване и валидация на входни файлове (`InputFiles/`), генериране на отчети.
-* **`Data/` & `Migrations/`** — `ApplicationDbContext`, конфигурации на моделите (Fluent API) и Code-First миграции за SQL Server.
-* **`Models/` & `ViewModels/`** — Домейн сущности (Entities) и специализирани ViewModels за сигурен трансфер на данни към изгледите.
-* **`Common/`** — Общи константи, валидационни правила и помощни класове.
-* **`Views/` & `wwwroot/`** — Razor изгледи, Bootstrap 5 стилизиране и клиентски ресурси.
+*  **Controllers/** — HTTP request handling, routing, and communication with the service layer.
+* **Services/** — Business logic, parsing and validation of external input files (InputFiles/), and report generation.
+* **Data/ & Migrations/** — ApplicationDbContext, entity configurations (Fluent API), and Code-First migrations for SQL Server.
+* **Models/ & ViewModels/** — Domain entities and dedicated ViewModels for secure data transfer to the views.
+* **Common/** — Shared constants, validation rules, and helper classes.
+* **Views/ & wwwroot/** — Razor views, Bootstrap 5 styling, and client-side assets.
 
----
-
-## 🛠️ Използвани Технологии
+### 🛠 Tech Stack
 
 * **Backend:** C# 12, .NET 8 / ASP.NET Core MVC
 * **Database & ORM:** Microsoft SQL Server, Entity Framework Core (Code-First)
 * **Frontend:** Razor Views, HTML5, CSS3, Bootstrap 5, JavaScript
 * **Tools:** Git, GitHub, Visual Studio 2022
 
----
+### 🗺 Roadmap
 
-## 🗺️ План за Развитие (Roadmap)
+* Build layered architecture (Controllers, Services, Data, ViewModels)
+* Design database schema and EF Core migrations
+* Implement external file loading and processing module (InputFiles)
+* Extended validation and visual error reporting during import
+* Summary report generation and export (Excel / PDF)
+* Unit and integration test coverage (xUnit / Moq)
 
-- [x] Изграждане на слоеста архитектура (`Controllers`, `Services`, `Data`, `ViewModels`)
-- [x] Проектиране на базата данни и EF Core миграции
-- [x] Модул за зареждане и обработка на входни файлове (`InputFiles`)
-- [ ] Разширена валидация и визуализация на грешките при импорт
-- [ ] Генериране и експорт на обобщени отчети (Excel / PDF)
-- [ ] Покритие с Unit и Integration тестове (xUnit / Moq)
+### 🚀 Local Setup
 
----
-
-## 🚀 Локално Стартиране
-
-1. Клонирайте репозиторито:
-   ```bash
-   git clone https://github.com
-   ```
-2. Актуализирайте Connection String-а в `appsettings.json`, ако е необходимо.
-3. Приложете миграциите към SQL Server:
-   ```bash
-   dotnet ef database update
-   ```
-4. Стартирайте приложението:
-   ```bash
-   dotnet run
-   ```
+1. Clone the repository: ``git clone https://github.com``
+2. Update the connection string in`` EnterpriseReportSystem/appsettings.json``, if necessary.
+3. Apply the migrations to SQL Server: ``dotnet ef database update``
+4. Run the application: ``dotnet run --project EnterpriseReportSystem``
