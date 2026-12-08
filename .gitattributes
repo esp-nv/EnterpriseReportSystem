@@ -1,6 +1,6 @@
 * text=auto
-wwwroot/lib/** linguist-vendored
-wwwroot/css/themes/** linguist-vendored
+**/wwwroot/lib/** linguist-vendored
+**/wwwroot/css/themes/** linguist-vendored
 *.min.css linguist-generated
 *.min.js linguist-generated
 *.map linguist-generated
