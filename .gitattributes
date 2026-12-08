@@ -1,6 +1,6 @@
-# Auto detect text files and perform LF normalization
 * text=auto
-*.css linguist-vendored
-*.min.css linguist-generated
 wwwroot/lib/** linguist-vendored
 wwwroot/css/themes/** linguist-vendored
+*.min.css linguist-generated
+*.min.js linguist-generated
+*.map linguist-generated
