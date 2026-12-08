@@ -2,4 +2,5 @@
 * text=auto
 *.css linguist-vendored
 *.min.css linguist-generated
-
+wwwroot/lib/** linguist-vendored
+wwwroot/css/themes/** linguist-vendored
